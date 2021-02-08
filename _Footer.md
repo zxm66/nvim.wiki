@@ -1,1 +1,1 @@
-# this is vim wiki 
+# this is wiki document
